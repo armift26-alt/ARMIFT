@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NYOBA DIKIT JIR🤭</title>
+    <meta name="description" content="Tool gratis untuk copy caption dan hashtag dari video TikTok dengan mudah dan cepat">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1> ARMI CHAN🤭</h1>
+            </div>
+            <nav class="nav">
+                <a href="#home">Home</a>
+                <a href="#features">Features</a>
+                <a href="#about">About</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="container">
+                <h2>Copy Caption TikTok dengan Mudah</h2>
+                <p class="subtitle">Salin caption, hashtag, dan deskripsi video TikTok dalam sekali klik!</p>
+                
+                <div class="search-box">
+                    <input 
+                        type="text" 
+                        id="tiktokUrl" 
+                        placeholder="Masukkan URL video TikTok di sini..."
+                        class="input-url"
+                    >
+                    <button id="getCaption" class="btn-primary">
+                        <span class="btn-text">Ambil Caption</span>
+                        <span class="loader"></span>
+                    </button>
+                </div>
+
+                <div class="example-url">
+                    <small>Contoh: https://www.tiktok.com/@username/video/1234567890</small>
+                </div>
+            </div>
+        </section>
+
+        <section class="result-section" id="resultSection" style="display: none;">
+            <div class="container">
+                <div class="result-card">
+                    <div class="video-info">
+                        <div class="video-thumbnail" id="videoThumbnail"></div>
+                        <div class="video-details">
+                            <h3 id="videoAuthor"></h3>
+                            <p id="videoStats"></p>
+                        </div>
+                    </div>
+
+                    <div class="caption-container">
+                        <div class="caption-header">
+                            <h3>Caption:</h3>
+                            <button class="btn-copy" id="copyCaption">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                                </svg>
+                                Copy Caption
+                            </button>
+                        </div>
+                        <div class="caption-text" id="captionText"></div>
+                    </div>
+
+                    <div class="hashtags-container">
+                        <div class="caption-header">
+                            <h3>Hashtags:</h3>
+                            <button class="btn-copy" id="copyHashtags">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                                </svg>
+                                Copy Hashtags
+                            </button>
+                        </div>
+                        <div class="hashtags-list" id="hashtagsList"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="features" id="features">
+            <div class="container">
+                <h2>Fitur Unggulan</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">⚡</div>
+                        <h3>Cepat & Mudah</h3>
+                        <p>Copy caption TikTok hanya dengan satu klik tanpa ribet</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🆓</div>
+                        <h3>Gratis 100%</h3>
+                        <p>Tidak ada biaya tersembunyi, gunakan sepuasnya</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🔒</div>
+                        <h3>Aman & Private</h3>
+                        <p>Data Anda aman, tidak ada penyimpanan informasi</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">#️⃣</div>
+                        <h3>Extract Hashtags</h3>
+                        <p>Pisahkan hashtag secara otomatis untuk kemudahan</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="how-to">
+            <div class="container">
+                <h2>Cara Menggunakan</h2>
+                <div class="steps">
+                    <div class="step">
+                        <div class="step-number">1</div>
+                        <h3>Buka TikTok</h3>
+                        <p>Buka aplikasi atau website TikTok dan cari video yang ingin Anda copy captionnya</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <h3>Copy URL Video</h3>
+                        <p>Klik tombol Share dan pilih "Copy Link" untuk mendapatkan URL video</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <h3>Paste & Get Caption</h3>
+                        <p>Paste URL di kolom di atas, klik "Ambil Caption" dan copy hasilnya!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <div class="container">
+                <h2>Tentang Tool Ini</h2>
+                <p>TikTok Caption Copier adalah tool gratis yang memudahkan Anda untuk menyalin caption, deskripsi, dan hashtag dari video TikTok. Sempurna untuk content creator yang ingin menganalisis caption populer atau menyimpan inspirasi untuk konten mereka.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 TikTok Caption Copier. All rights reserved.</p>
+            <p class="disclaimer">Disclaimer: Tool ini tidak berafiliasi dengan TikTok. Gunakan dengan bijak dan hormati hak cipta konten creator.</p>
+        </div>
+    </footer>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
